@@ -5,6 +5,7 @@
 **Overview:** A multi-view dashboard for financial analysis of UEFA Club Competitions, providing insights into partner rights fees, payment diligence, and competition budget management. Built on two independent data pipelines feeding distinct analytical views.
 
 **Tool:** Integrated BI / Dashboard solution in Databricks Workspace
+Data update: Dashboard is updated every Friday 14:30 (Swiss time) following the ingested data pipelines runs (DCB every Friday 13:00 Swiss time), Payment every Friday 14:00 Swiss time).
 
 ---
 
