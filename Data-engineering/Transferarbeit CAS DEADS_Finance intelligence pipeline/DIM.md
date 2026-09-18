@@ -84,7 +84,7 @@ WHERE NOT EXISTS (
 
 ---
 
-### `team.dim.umcc.partner` (SQL, static)
+### `team.dim.umcc_partner` (SQL, static)
 
 #### A) Creation
 
